@@ -1,0 +1,28 @@
+# KiCad
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*-backups/
+*.bck
+
+# OpenSCAD
+*.bak
+*~
+
+# Build artifacts
+*.stl
+*.step
+*.stp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.pyc
